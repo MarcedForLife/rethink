@@ -47,6 +47,7 @@ const t2deviceTypes: Record<string, T2Factory> = {
     ['F_V8_Y___W.B_2QEUK']: F_V8_Y___W_B_2QEUK,
     ['Y_V8_F___W.B_2QEUK']: Y_V8_F___W_B_2QEUK,
     ['F_V__Y___W.B_2QEUK']: F_V8_Y___W_B_2QEUK, // NOTE: we reuse F_V8_Y___W_B_2QEUK as the models appear to be compatible
+    ['F_VC_Y___W.B__QEUK']: F_V8_Y___W_B_2QEUK, // NOTE: untested reuse, same B-family front-loader one generation on
     ['VCDWL2QEUK']: VCDWL2QEUK, // LG F4X7511TWS front-load washer (matched on modelId VCDWL2QEUK)
     ['F_V__F___W.B_1QEUK']: F_V__F___W_B_1QEUK,
     ['F_VB_F___W.B_2QEUK']: F_VB_F___W_B_2QEUK, // LG CV74J7S2QA washer/dryer combo
